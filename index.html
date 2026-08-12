@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Anand Sports Academy — Martial Arts, Combat Sports, Fitness and Self Defence." />
+    <title>Anand Sports Academy — Train with purpose</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --ink:#101216; --paper:#f6f1e9; --orange:#ff4a22; --gold:#e3b254; --muted:#6a6d73; --line:rgba(16,18,22,.14); }
+      * { box-sizing:border-box; }
+      html { scroll-behavior:smooth; }
+      body { margin:0; color:var(--ink); background:var(--paper); font-family:"DM Sans",Arial,sans-serif; }
+      a { color:inherit; text-decoration:none; }
+      .shell { width:min(1160px,calc(100% - 40px)); margin:auto; }
+      .eyebrow { letter-spacing:.14em; font-size:11px; font-weight:700; text-transform:uppercase; }
+      header { position:absolute; z-index:5; top:0; left:0; right:0; color:white; border-bottom:1px solid rgba(255,255,255,.18); }
+      .nav { min-height:82px; display:flex; align-items:center; justify-content:space-between; gap:28px; }
+      .brand { display:flex; align-items:center; gap:11px; font-family:"Barlow Condensed",sans-serif; font-weight:700; line-height:.86; letter-spacing:.03em; font-size:20px; text-transform:uppercase; }
+      .mark { width:36px; height:36px; border:2px solid var(--gold); display:grid; place-items:center; transform:rotate(45deg); }
+      .mark b { transform:rotate(-45deg); color:var(--gold); font:800 17px "Barlow Condensed",sans-serif; }
+      nav { display:flex; align-items:center; gap:24px; font-size:13px; font-weight:600; }
+      nav a:hover { color:var(--gold); }
+      .button { display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:46px; padding:0 21px; background:var(--orange); color:white; border:1px solid var(--orange); font-size:12px; font-weight:700; letter-spacing:.07em; text-transform:uppercase; transition:.2s ease; }
+      .button:hover { transform:translateY(-2px); background:#ff603d; }
+      .button.outline { background:transparent; border-color:rgba(255,255,255,.55); }
+      .button.outline:hover { background:white; color:var(--ink); }
+      .hero { min-height:760px; color:white; overflow:hidden; position:relative; background:#181a1e; isolation:isolate; }
+      .hero:before { content:""; position:absolute; inset:0; z-index:-2; background:radial-gradient(circle at 72% 35%,rgba(255,74,34,.38),transparent 23%), linear-gradient(105deg,rgba(13,14,17,.96) 20%,rgba(13,14,17,.66) 60%,rgba(13,14,17,.3)); }
+      .hero:after { content:""; position:absolute; z-index:-3; inset:0; opacity:.65; background-image:linear-gradient(120deg,transparent 45%,rgba(255,255,255,.08) 45.1%,transparent 45.5%),repeating-linear-gradient(90deg,transparent 0 96px,rgba(255,255,255,.025) 97px 98px); }
+      .hero-art { position:absolute; z-index:-1; right:-3vw; bottom:-90px; width:min(60vw,780px); height:680px; opacity:.9; }
+      .ring { position:absolute; border:2px solid rgba(227,178,84,.55); border-radius:50%; }
+      .ring.a { width:580px;height:580px;right:45px;top:35px; }
+      .ring.b { width:420px;height:420px;right:125px;top:115px; border-color:rgba(255,255,255,.18); }
+      .fighter { position:absolute; right:180px; bottom:44px; width:250px; height:470px; background:linear-gradient(135deg,#e1b783 0 18%,#1d1f24 18% 44%,#f25b36 44% 46%,#17191d 46% 100%); clip-path:polygon(38% 0,62% 0,70% 15%,94% 25%,83% 31%,69% 28%,77% 53%,100% 67%,93% 76%,64% 60%,63% 100%,37% 100%,34% 60%,7% 75%,0 66%,27% 51%,31% 28%,15% 35%,6% 26%,30% 15%); filter:drop-shadow(35px 20px 0 rgba(0,0,0,.28)); }
+      .hero-content { padding:178px 0 135px; max-width:700px; }
+      .hero h1 { margin:20px 0 24px; max-width:680px; font:800 clamp(64px,9vw,124px)/.82 "Barlow Condensed",sans-serif; letter-spacing:-.035em; text-transform:uppercase; }
+      .hero h1 em { font-style:normal; color:var(--gold); }
+      .hero p { color:#d8d8d8; max-width:470px; line-height:1.7; font-size:16px; margin-bottom:33px; }
+      .actions { display:flex; gap:12px; flex-wrap:wrap; }
+      .hero-foot { position:absolute; bottom:25px; left:50%; transform:translateX(-50%); width:min(1160px,calc(100% - 40px)); display:flex; justify-content:space-between; color:#c9c9c9; font-size:12px; }
+      .hero-foot span:last-child { color:var(--gold); }
+      .numbers { background:var(--orange); color:white; }
+      .numbers .shell { display:grid; grid-template-columns:repeat(4,1fr); }
+      .stat { padding:28px 18px; border-right:1px solid rgba(255,255,255,.25); }
+      .stat:first-child { padding-left:0; }.stat:last-child{border:0;}
+      .stat b { display:block; font:700 42px/.9 "Barlow Condensed",sans-serif; }.stat span { font-size:12px; text-transform:uppercase; letter-spacing:.08em; }
+      section { padding:108px 0; }
+      .intro { display:grid; grid-template-columns:1fr 1.25fr; gap:100px; align-items:start; }
+      h2 { margin:12px 0 0; font:800 clamp(42px,5vw,65px)/.9 "Barlow Condensed",sans-serif; letter-spacing:-.03em; text-transform:uppercase; }
+      .intro-copy { font-size:17px; line-height:1.75; color:#45484d; padding-top:14px; }.intro-copy p:first-child{margin-top:0; color:var(--ink); font-weight:600;}
+      .programs { background:#191b20; color:white; }
+      .section-head { display:flex; justify-content:space-between; align-items:end; gap:30px; margin-bottom:44px; }.section-head .eyebrow{color:var(--gold);}.section-head p{max-width:330px; color:#aeb0b5; line-height:1.55; margin:0; font-size:14px;}
+      .program-grid { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #44464b; border-left:1px solid #44464b; }
+      .program { min-height:210px; position:relative; padding:25px; border-right:1px solid #44464b; border-bottom:1px solid #44464b; overflow:hidden; transition:.25s ease; }
+      .program:hover { background:var(--orange); transform:translateY(-4px); }.program:hover .glyph{color:#ffe7d9;}.program:hover small{color:white;}
+      .glyph { display:block; color:var(--gold); font:700 48px/1 "Barlow Condensed",sans-serif; margin-bottom:54px; }.program h3{font:700 28px/.9 "Barlow Condensed",sans-serif; text-transform:uppercase; margin:0;}.program small { display:block; color:#aeb0b5; margin-top:8px; font-size:11px; letter-spacing:.07em; text-transform:uppercase; }
+      .journey { display:grid; grid-template-columns:1fr 1fr; gap:80px; }.journey-card{padding:35px;background:#e9e1d4;}.journey-card h3{font:700 35px/.9 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:15px 0 32px;}.steps{list-style:none;padding:0;margin:0;counter-reset:step}.steps li{border-top:1px solid var(--line);padding:15px 0 15px 42px;position:relative;font-weight:600}.steps li:before{counter-increment:step;content:"0" counter(step);position:absolute;left:0;color:var(--orange);font:700 18px "Barlow Condensed",sans-serif}.quote{padding:34px;background:var(--ink);color:white;display:flex;flex-direction:column;justify-content:space-between}.quote blockquote{font:600 clamp(25px,3vw,38px)/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0}.quote p{color:#c6c6c6;font-size:13px;margin-top:35px}.quote strong{color:var(--gold)}
+      .cta { text-align:center; background:var(--gold); padding:92px 0; }.cta h2{max-width:700px;margin:15px auto 28px}.cta p{max-width:480px;margin:0 auto 30px;line-height:1.6}.cta .button{background:var(--ink);border-color:var(--ink)}
+      footer{background:#111318;color:#c7c7c7;padding:52px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:45px}.footer-top .brand{color:white}.footer-links{display:flex;gap:22px;font-size:13px}.footer-bottom{padding-top:20px;border-top:1px solid #36383c;font-size:11px;display:flex;justify-content:space-between;color:#8f9195}
+      @media(max-width:760px){ nav{display:none}.hero{min-height:700px}.hero-content{padding-top:150px}.hero-art{opacity:.28;right:-170px}.hero-foot{display:none}.numbers .shell{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(n+3){border-top:1px solid rgba(255,255,255,.25)}.intro,.journey{grid-template-columns:1fr;gap:35px}.program-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:20px}.footer-top,.footer-bottom{flex-direction:column}.footer-links{flex-wrap:wrap}section{padding:72px 0}}
+    </style>
+  </head>
+  <body>
+    <header><div class="shell nav"><a class="brand" href="#top"><span class="mark"><b>A</b></span><span>Anand Sports<br/>Academy</span></a><nav><a href="#about">About</a><a href="#programs">Programs</a><a href="#journey">Academy Life</a><a href="#contact">Contact</a></nav><a class="button" href="#join">Join the Academy</a></div></header>
+    <main id="top">
+      <section class="hero"><div class="hero-art"><i class="ring a"></i><i class="ring b"></i><i class="fighter"></i></div><div class="shell hero-content"><span class="eyebrow">Martial Arts · Combat Sports · Fitness</span><h1>Train with <em>purpose.</em><br/>Rise with power.</h1><p>More than a training academy. A place to build discipline, confidence and a stronger future—one session at a time.</p><div class="actions"><a class="button" href="#join">Start your journey <span>→</span></a><a class="button outline" href="#programs">Explore programs</a></div></div><div class="hero-foot"><span>ANAND SPORTS ACADEMY · EST. 2010</span><span>TRAIN · DISCIPLINE · EMPOWER</span></div></section>
+      <section class="numbers"><div class="shell"><div class="stat"><b>08</b><span>Training programs</span></div><div class="stat"><b>01</b><span>Academy, one family</span></div><div class="stat"><b>100%</b><span>Focused growth</span></div><div class="stat"><b>∞</b><span>Potential within</span></div></div></section>
+      <section id="about"><div class="shell intro"><div><span class="eyebrow">The Anand standard</span><h2>Build more than strength.</h2></div><div class="intro-copy"><p>Every student arrives with their own goal. Our job is to give them the discipline, guidance and confidence to reach it.</p><p>From a child’s first martial-arts class to an athlete refining their competitive edge, Anand Sports Academy combines expert coaching with a culture of respect, resilience and community.</p><a class="button" style="margin-top:15px" href="#join">Discover the academy</a></div></div></section>
+      <section class="programs" id="programs"><div class="shell"><div class="section-head"><div><span class="eyebrow">Find your discipline</span><h2>Train your way.</h2></div><p>Eight focused programs. One powerful environment to develop skill, fitness and self-belief.</p></div><div class="program-grid"><article class="program"><span class="glyph">01</span><h3>Karate</h3><small>Technique · Kata · Kumite</small></article><article class="program"><span class="glyph">02</span><h3>Taekwondo</h3><small>Speed · Form · Sparring</small></article><article class="program"><span class="glyph">03</span><h3>Boxing</h3><small>Footwork · Focus · Power</small></article><article class="program"><span class="glyph">04</span><h3>Kickboxing</h3><small>Conditioning · Striking</small></article><article class="program"><span class="glyph">05</span><h3>Judo</h3><small>Balance · Throws · Control</small></article><article class="program"><span class="glyph">06</span><h3>Yoga</h3><small>Breath · Mobility · Calm</small></article><article class="program"><span class="glyph">07</span><h3>Fitness</h3><small>Strength · Endurance · Energy</small></article><article class="program"><span class="glyph">08</span><h3>Self Defence</h3><small>Awareness · Confidence · Safety</small></article></div></div></section>
+      <section id="journey"><div class="shell journey"><div class="journey-card"><span class="eyebrow">Your first step</span><h3>Your journey starts here.</h3><ol class="steps"><li>Choose your training program</li><li>Meet your coach and find your batch</li><li>Train with consistency and purpose</li><li>Track your progress and achievements</li></ol></div><aside class="quote"><blockquote>“Discipline is the bridge between who you are and who you can become.”</blockquote><p><strong>ANAND SPORTS ACADEMY</strong><br/>A place for beginners, athletes and champions in the making.</p></aside></div></section>
+      <section class="cta" id="join"><div class="shell"><span class="eyebrow">Ready when you are</span><h2>Take the first step. We’ll help you take the next.</h2><p>Explore the program that feels right for you and begin building confidence that carries beyond the mat.</p><a class="button" href="mailto:hello@anandsportsacademy.in?subject=Academy%20enquiry">Enquire to join <span>→</span></a></div></section>
+    </main>
+    <footer id="contact"><div class="shell"><div class="footer-top"><a class="brand" href="#top"><span class="mark"><b>A</b></span><span>Anand Sports<br/>Academy</span></a><div class="footer-links"><a href="#about">About</a><a href="#programs">Programs</a><a href="#journey">Academy Life</a><a href="mailto:hello@anandsportsacademy.in">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Anand Sports Academy. All rights reserved.</span><span>Train · Discipline · Empower</span></div></div></footer>
+  </body>
+</html>
